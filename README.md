@@ -1,6 +1,6 @@
 <div align="center">
 
-![HELLO, WORLD! — Rian Oliveira](assets/terminal-pixel.svg)
+![HELLO, WORLD! — Rian Oliveira](assets/terminal-pixel.gif)
 
 ### Olá, eu sou o Rian Oliveira! 👋
 
