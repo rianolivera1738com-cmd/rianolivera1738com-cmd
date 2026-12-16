@@ -6,9 +6,9 @@
   <clipPath id="reveal"><rect class="reveal" x="0" y="0" width="468" height="42"/></clipPath>
 </defs>
 <style>
-.reveal{animation:type 1.8s steps(13,end) both}
-.cursor-position{animation:advance 1.8s steps(13,end) both}
-.cursor{animation:blink .85s step-end 1.8s 4}
+.reveal{animation:type 1.8s steps(13,end) infinite}
+.cursor-position{animation:advance 1.8s steps(13,end) infinite}
+.cursor{animation:blink .85s step-end infinite}
 @keyframes advance{from{transform:translateX(-468px)}to{transform:translateX(0)}}
 @keyframes type{from{width:0}to{width:468px}}
 @keyframes blink{50%{opacity:0}}
