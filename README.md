@@ -8,9 +8,11 @@
 
 📍 Belo Horizonte, MG · 🎯 Em busca de estágio em TI
 
-[![Ver meu Portfólio](https://img.shields.io/badge/🌐_PORTF%C3%93LIO_ONLINE-rianolivera1738com--cmd.github.io-22d3ee?style=for-the-badge&labelColor=060d24)](https://rianolivera1738com-cmd.github.io/)
+<a href="https://rianolivera1738com-cmd.github.io/">
+  <img src="assets/portfolio-btn.svg" alt="Acessar portfólio online de Rian Oliveira" width="460" />
+</a>
 
-[Portfólio](https://rianolivera1738com-cmd.github.io/) · [LinkedIn](https://www.linkedin.com/in/rian-oliveira-a45b132b5/) · [E-mail](mailto:rianolivera1738.com@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rian-oliveira-a45b132b5/) · [E-mail](mailto:rianolivera1738.com@gmail.com)
 
 </div>
 
